@@ -13,6 +13,5 @@ if(NOT CMAKE_BUILD_TYPE)
 endif()
 
 if(CMAKE_CXX_COMPILER_ID STREQUAL GNU OR CMAKE_CXX_COMPILER_ID STREQUAL Clang)
-  target_compile_options(code PRIVATE -O2 -pipe -static-libstdc++)
+  target_compile_options(code PRIVATE -O2 -pipe)
 endif()
-
